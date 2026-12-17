@@ -1,90 +1,168 @@
-# `> Hey, I'm Garima!` 👾
+<!--
+     ██████╗  █████╗ ██████╗ ██╗███╗   ███╗ █████╗
+    ██╔════╝ ██╔══██╗██╔══██╗██║████╗ ████║██╔══██╗
+    ██║  ███╗███████║██████╔╝██║██╔████╔██║███████║
+    ██║   ██║██╔══██║██╔══██╗██║██║╚██╔╝██║██╔══██║
+    ╚██████╔╝██║  ██║██║  ██║██║██║ ╚═╝ ██║██║  ██║
+     ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝╚═╝  ╚═╝
+-->
 
-### `B.Tech CSE '29` | Developer | Builder | Curious Mind
+<div align="center">
 
-**I turn coffee ☕, curiosity, and questionable debugging decisions into working projects.**
+# `root@garima:~$ whoami`
 
-I like building things, breaking them, figuring out why they broke, and occasionally pretending it was part of the plan.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00F7A5&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Garima+%F0%9F%91%BE;Developer+by+choice%2C+Debugger+by+force.;Building.+Breaking.+Learning.+Repeating.;Turning+%22what+if%3F%22+into+working+code." />
 
-Currently exploring the intersection of **Software Development, DSA, and AI** — one commit, one bug, and one side project at a time.
+### `B.Tech CSE '29` • Developer • Builder • Professional Bug Creator
 
----
+**I don't just write code. I make ideas compile.** ⚡
 
-### `// who_am_i();`
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00F7A5?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/garima-mourya-05b747384/)
+[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garima72)
 
-- 🎓 Pursuing B.Tech in Computer Science at **SRMS CET**.
-- 💻 Building with **C++, Python, JavaScript & MERN Stack**.
-- 🧠 Strengthening DSA and problem-solving skills.
-- 🤖 Exploring AI/ML and AI Engineering.
-- 🌱 Getting my hands dirty with Open Source.
-- 🚀 Always up for hackathons, experiments, and ideas that deserve to exist.
-
-### `// my_tech_stack`
-
-**Languages**
- 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Frontend & Backend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+</div>
 
 ---
 
-### `// things_i've_done();`
+### `01 // SYSTEM_IDENTITY`
 
-- 🏆 **2× Hackathon Finalist** — Turning ideas into solutions under pressure.
-- 💚 **Google Student Ambassador '26** — Exploring technology, creating experiences, and bringing people closer to AI.
-- 🌍 **Open Source Contributor** — Taking my first steps into collaborative development.
+```python
+class Garima:
+    def __init__(self):
+        self.role = "B.Tech CSE Student"
+        self.college = "SRMS CET"
+        self.interests = [
+            "Software Development",
+            "Data Structures & Algorithms",
+            "Artificial Intelligence",
+            "Open Source"
+        ]
+        self.current_mission = "Build things that matter"
 
----
+    def daily_routine(self):
+        return [
+            "Learn something new",
+            "Solve problems",
+            "Build projects",
+            "Debug unexpected behavior",
+            "Repeat until it works"
+        ]
 
-### `// things_i'm_building();`
+me = Garima()
+```
 
-I believe the best way to learn is to build something that actually works.
+I'm a CSE student who loves turning random ideas into actual projects.
 
-Some things I've been experimenting with:
+Sometimes it starts with a simple question. Sometimes it starts at 2 AM with 47 browser tabs open.
 
-- 🧩 **BorrowCircle** — A campus-focused platform for borrowing and lending.
-- ♿ **BridgeID** — An accessibility-focused digital identity concept.
-- 📊 **PricePulse** — A price-tracking experiment using Python and Selenium.
-- 🌐 **GARIMA.DEV** — My evolving developer portfolio.
+Either way, I'm building.
 
-More experiments, fewer excuses.
+### `02 // TECH_ARMORY`
 
----
+**LANGUAGES**
 
-### `// github.exe`
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,js" />
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=garima72&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+**DEVELOPMENT**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=garima72&layout=compact&theme=tokyonight&hide_border=true)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=garima72&theme=tokyonight&hide_border=true)
+**TOOLS & ENVIRONMENT**
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,selenium" />
+</p>
 
-### `// let's_connect();`
+### `03 // CURRENTLY_RUNNING`
 
-I'm always interested in meeting people who build cool things, share knowledge, and aren't afraid to experiment.
+```bash
+$ ./current_mission.sh
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garima72)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
+[RUNNING] C++ & DSA
+[RUNNING] MERN Stack Development
+[RUNNING] AI / ML Exploration
+[RUNNING] Open Source Contributions
+[RUNNING] Building real-world projects
 
----
+STATUS: Still loading... but making progress.
+```
 
-**`while(alive) { learn(); build(); breakThings(); repeat(); }`** ⚡
+### `04 // QUEST_LOG 🏆`
 
-<sub>Made with curiosity, commits, and a suspicious number of browser tabs. © Garima</sub>
+| Achievement | Status |
+|---|---|
+| Hackathons | 🏆 2× Finalist |
+| Google Student Ambassador | 💚 GSA '26 |
+| Open Source | 🌍 Contributor |
+| Problem Solving | ⚡ Daily practice |
+
+### `05 // EXPERIMENTS_AND_PROJECTS`
+
+> Less talking. More building.
+
+| Project | What it does |
+|---|---|
+| **BorrowCircle** | Campus borrowing & lending platform |
+| **BridgeID** | Accessibility-focused digital identity concept |
+| **PricePulse** | Python + Selenium price tracking |
+| **GARIMA.DEV** | My personal developer portfolio |
+| **Digital Clock** | A simple project with a ticking purpose |
+
+### `06 // GITHUB_INTELLIGENCE 📡`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=garima72&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=garima72&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=garima72&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=garima72&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+### `07 // DEVELOPER_MANIFESTO`
+
+```javascript
+while (true) {
+    learn();
+    build();
+    experiment();
+
+    if (bugFound) {
+        debug();
+        questionLifeChoices();
+        fix();
+    }
+
+    repeat();
+}
+```
+
+**Current philosophy:**
+
+- Don't wait until you're ready. Start building.
+- Don't fear bugs. They're unpaid mentors.
+- Don't chase every technology. Understand what you build.
+- Don't just collect certificates. Create things worth showing.
+
+### `08 // ESTABLISH_CONNECTION 🤝`
+
+<div align="center">
+
+**Got an interesting idea? Let's build something ridiculous (and useful).**
+
+[![LinkedIn](https://img.shields.io/badge/CONNECT_WITH_ME-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/garima-mourya-05b747384/)
+[![GitHub](https://img.shields.io/badge/FOLLOW_MY_CODE-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/garima72)
+
+<img src="https://komarev.com/ghpvc/?username=garima72&style=for-the-badge&color=00f7a5&label=PROFILE+VISITORS" />
+
+### `01010100 01001000 01000001 01010100 00100111 01010011 00100000 01000001 00100000 01010111 01010010 01000001 01010000`
+
+**`exit(0);` — Just kidding. Back to coding.** 👾
+
+</div>
